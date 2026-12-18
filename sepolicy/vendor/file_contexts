@@ -46,7 +46,7 @@
 /vendor/bin/hw/android\.hardware\.power-service\.lineage-libperfmgr                                u:object_r:hal_power_default_exec:s0
 
 # Sensor stuff
-/(vendor|system\/vendor)/bin/hw/android\.hardware\.sensors-service(\.multihal)?  u:object_r:hal_sensors_default_exec:s0
+/(vendor|system\/vendor)/bin/hw/android\.hardware\.sensors-service(\.multihal|\.transsion)?  u:object_r:hal_sensors_default_exec:s0
 
 # Trancam
 /(system\/vendor|vendor)/bin/hw/vendor\.transsion\.hardware\.trancam\.trancamserver@1\.0-service     u:object_r:trancamserver_exec:s0
@@ -75,3 +75,5 @@
 /(vendor|system\/vendor)/bin/hw/android\.hardware\.vibrator-service\.mediatek                u:object_r:hal_vibrator_default_exec:s0
 /sys/devices/platform/soc/1101a000.i2c/i2c-6/6-0034/leds/vibrator_single(/.*)?               u:object_r:sysfs_vibrator:s0
 /sys/devices/platform/soc/1101a000.i2c/i2c-6/6-005a/leds/vibrator_single(/.*)?               u:object_r:sysfs_vibrator:s0
+/sys/devices/platform/soc/regulator_vibrator/leds/vibrator(/.*)?                             u:object_r:sysfs_vibrator:s0
+/sys/devices/platform/regulator_vibrator/leds/vibrator(/.*)?                                 u:object_r:sysfs_vibrator:s0
