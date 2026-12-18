@@ -281,7 +281,7 @@ PRODUCT_PACKAGES += \
 
 # Lights
 PRODUCT_PACKAGES += \
-    android.hardware.light-service.lineage
+    android.hardware.lights-service.transsion
 
 # Lineage-Specific Overlays
 PRODUCT_PACKAGES += \
@@ -448,7 +448,7 @@ PRODUCT_PACKAGES += \
     android.hardware.sensors@2.1.vendor:64 \
     android.frameworks.sensorservice@1.0:64 \
     android.frameworks.sensorservice@1.0.vendor:64 \
-    android.hardware.sensors-service.multihal \
+    android.hardware.sensors-service.transsion \
     android.hardware.sensors@2.0-subhal-impl-1.0 \
     android.hardware.sensors@2.0-ScopedWakelock.vendor:64
 
@@ -471,6 +471,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
     hardware/mediatek \
+    hardware/transsion \
     hardware/mediatek/libmtkperf_client \
     hardware/nxp/nfc \
     hardware/lineage/interfaces/power-libperfmgr \

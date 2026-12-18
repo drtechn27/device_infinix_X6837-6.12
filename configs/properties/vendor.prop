@@ -173,7 +173,7 @@ ro.vendor.mediatek.version.release=alps-mp-s0.mp1.rc-V15.102_reallytek.s0mp1rc.k
 
 # Misc
 persist.vendor.factory.GB2312=no
-persist.vendor.kernel.version=5
+persist.vendor.kernel.version=6
 persist.vendor.uxcompaction_enable=true
 ro.limit_cache.support=1
 ro.logd.kernel=false

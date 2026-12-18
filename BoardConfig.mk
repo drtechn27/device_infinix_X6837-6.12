@@ -87,7 +87,7 @@ TARGET_SCREEN_DENSITY := 420
 # Graphics
 TARGET_USES_VULKAN := true
 
-# Kernel - use X6837-specific prebuilt (matches our modules/DTB, avoids GKI KMI mismatch)
+# Kernel - use X6837 Linux 6.12 prebuilt output (drtechn27/device_infinix_X6837-kernel-6.12)
 TARGET_NO_KERNEL_OVERRIDE := true
 LOCAL_KERNEL := $(KERNEL_PATH)/Image.gz
 PRODUCT_COPY_FILES += \
